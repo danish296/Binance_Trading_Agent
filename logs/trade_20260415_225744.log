@@ -1,0 +1,8 @@
+2026-04-15 22:57:44 | INFO     | trading_bot | Logging initialised -> logs\trade_20260415_225744.log
+2026-04-15 22:57:44 | DEBUG    | trading_bot | -> GET /fapi/v1/time params={} (attempt 1)
+2026-04-15 22:57:45 | DEBUG    | trading_bot | <- 200 {"serverTime":1776274076658}
+2026-04-15 22:57:45 | INFO     | trading_bot | Time sync: server offset = +11859 ms
+2026-04-15 22:57:45 | INFO     | trading_bot | Placing BUY MARKET order: BTCUSDT qty=0.001000
+2026-04-15 22:57:45 | DEBUG    | trading_bot | -> POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1776274076897, 'recvWindow': 5000, 'signature': 'ca68d55451b8cc58674575044e25034c22b5bcb7ea25ea8b9299d23d673cb543'} (attempt 1)
+2026-04-15 22:57:45 | DEBUG    | trading_bot | <- 200 {"orderId":13037451295,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"Z25V9FoA5vPpcp4NhvUOQH","price":"0.00","avgPrice":"74074.300000","origQty":"0.0010","executedQty":"0.0010","cumQty":"0.0010","cumQuote":"74.074300","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDa
+2026-04-15 22:57:45 | INFO     | trading_bot | Order placed -> id=13037451295 status=FILLED execQty=0.0010 avgPrice=74074.300000

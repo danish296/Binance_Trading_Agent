@@ -1,0 +1,8 @@
+2026-04-15 22:57:52 | INFO     | trading_bot | Logging initialised -> logs\trade_20260415_225752.log
+2026-04-15 22:57:53 | DEBUG    | trading_bot | -> GET /fapi/v1/time params={} (attempt 1)
+2026-04-15 22:57:53 | DEBUG    | trading_bot | <- 200 {"serverTime":1776274085138}
+2026-04-15 22:57:53 | INFO     | trading_bot | Time sync: server offset = +11857 ms
+2026-04-15 22:57:53 | INFO     | trading_bot | Placing SELL LIMIT order: ETHUSDT qty=0.010000 price=3500.0
+2026-04-15 22:57:53 | DEBUG    | trading_bot | -> POST /fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'newOrderRespType': 'RESULT', 'price': 3500.0, 'timeInForce': 'GTC', 'timestamp': 1776274085376, 'recvWindow': 5000, 'signature': '798366c2d847595b5b9ef3eac6dc2fc248752b123847a39cf1f69497548e7400'} (attempt 1)
+2026-04-15 22:57:53 | DEBUG    | trading_bot | <- 200 {"orderId":8645458831,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"u1bl4B4w9lyy2ppJy1P4sL","price":"3500.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-04-15 22:57:53 | INFO     | trading_bot | Order placed -> id=8645458831 status=NEW execQty=0.000 avgPrice=0.00
