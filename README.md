@@ -66,10 +66,20 @@ Each layer has a single responsibility and can be tested or swapped independentl
 
 ### 1. Clone the Repository
 
+The default branch is **`main`**.
+
 ```bash
-git clone https://github.com/<your-username>/trading-bot.git
-cd trading-bot
+git clone https://github.com/danish296/Binance_Trading_Agent.git
+cd Binance_Trading_Agent
 ```
+
+If your fork or mirror still uses `master` as the remote default, clone explicitly with:
+
+```bash
+git clone -b main https://github.com/danish296/Binance_Trading_Agent.git
+```
+
+**Repository owners (GitHub):** To make **`main`** the default branch on GitHub: open the repo → **Settings** → **General** → **Default branch** → switch to **`main`** → **Update**. After that, you can remove the old **`master`** branch under **Branches** if it is no longer needed.
 
 ### 2. Create a Virtual Environment
 
